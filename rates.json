@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-21",
+  "payroll": {
+    "2026": {
+      "updatedAt": "2026-12-21",
+      "minimumWage": { "gross": 33030.00, "net": 28075.50 },
+      "sgk": {
+        "floor": 33030.00,
+        "ceiling": 297270.00,
+        "employeePercent": 14,
+        "unemploymentEmployeePercent": 1,
+        "retireeEmployeePercent": 7.5
+      },
+      "stampTaxPercent": 0.759,
+      "incomeTaxBrackets": [
+        { "upTo": 190000, "percent": 15 },
+        { "upTo": 400000, "percent": 20 },
+        { "upTo": 1500000, "percent": 27 },
+        { "upTo": 5300000, "percent": 35 },
+        { "upTo": null, "percent": 40 }
+      ],
+      "benefits": {
+        "mealIncomeTaxDaily": 300,
+        "mealCardIncomeTaxDaily": 330,
+        "mealSgkDaily": [
+          { "from": "2026-01-01", "amount": 158 },
+          { "from": "2026-04-17", "amount": 300 }
+        ],
+        "transportPassIncomeTaxDaily": 158,
+        "disabilityMonthly": { "1": 12000, "2": 7000, "3": 3000 }
+      },
+      "sources": [
+        "ÇSGB duyurusu, 23.12.2025: 2026 asgari ücret (brüt 33.030,00 / net 28.075,50 TL)",
+        "EY Sosyal Güvenlik ve İş Mevzuatı Sirküler No: 54, 24.12.2025: SGK taban ve tavan (tavan = taban x 9, 7566 sayılı Kanun)",
+        "Gelir Vergisi Genel Tebliği (Seri No: 332), Resmî Gazete 31.12.2025: 2026 gelir vergisi tarifesi (ücretliler)",
+        "Ekonomi Gazetesi, 08.01.2026: asgari ücret gelir vergisi istisnası 4.211,33 / 4.537,75 / 5.615,10 TL (çapraz kontrol)",
+        "Gelir Vergisi Genel Tebliği (Seri No: 332): yemek istisnası günlük 300 TL (KDV hariç; kartta KDV dahil 330 TL), ayni yol istisnası günlük 158 TL (ikincil kaynaklardan doğrulandı)",
+        "7577 sayılı Kanun (Resmî Gazete 17.04.2026, m.10): nakdi yemek yardımında SGK istisnası günlük 158 TL'den 300 TL'ye çıkarıldı (ikincil kaynaklardan doğrulandı)",
+        "GİB 2026 Ücret Geliri Rehberi: aylık engellilik indirimi 1. derece 12.000, 2. derece 7.000, 3. derece 3.000 TL (ikincil kaynaklardan doğrulandı)",
+        "SGDP (emekli çalışan): işçi payı %7,5, işsizlik sigortası kesilmez (ikincil kaynaklardan doğrulandı)"
+      ]
+    }
+  },
+  "tax": {
+    "2026": {
+      "updatedAt": "2026-12-21",
+      "vatPercents": [1, 10, 20],
+      "nonWageIncomeTaxBrackets": [
+        { "upTo": 190000, "percent": 15 },
+        { "upTo": 400000, "percent": 20 },
+        { "upTo": 1000000, "percent": 27 },
+        { "upTo": 5300000, "percent": 35 },
+        { "upTo": null, "percent": 40 }
+      ],
+      "stampTax": {
+        "maxPerPaper": "29115961.10",
+        "items": [
+          { "id": "contract", "label": "Sözleşme, taahhütname, temlikname (parası belli)", "perMille": 9.48 },
+          { "id": "rent", "label": "Kira sözleşmesi (süre boyunca toplam kira)", "perMille": 1.89 },
+          { "id": "used_vehicle", "label": "İkinci el araç satış sözleşmesi", "perMille": 1.89 },
+          { "id": "guarantee", "label": "Kefalet, teminat ve rehin senedi", "perMille": 9.48 },
+          { "id": "termination", "label": "Fesihname", "perMille": 1.89 },
+          { "id": "arbitration", "label": "Tahkimname ve sulhname (parası belli)", "perMille": 9.48 },
+          { "id": "distance_sale", "label": "Mesafeli satış, taksitli satış ve abonelik sözleşmesi", "perMille": 9.48 },
+          { "id": "tender", "label": "İhale kararı", "perMille": 5.69 },
+          { "id": "salary_receipt", "label": "Maaş, ücret, ikramiye ve harcırah makbuzu", "perMille": 7.59 },
+          { "id": "decision_fixed", "label": "Karar (parası belli olmayan)", "amount": "799.80" },
+          { "id": "arbitration_fixed", "label": "Tahkimname ve sulhname (parası belli olmayan)", "amount": "799.80" },
+          { "id": "income_tax_return", "label": "Yıllık gelir vergisi beyannamesi", "amount": "1189.50" },
+          { "id": "corporate_tax_return", "label": "Kurumlar vergisi beyannamesi", "amount": "1605.80" },
+          { "id": "vat_return", "label": "KDV, muhtasar ve diğer vergi beyannamesi", "amount": "791.00" },
+          { "id": "customs_declaration", "label": "Gümrük beyannamesi", "amount": "1605.80" },
+          { "id": "municipality_declaration", "label": "Belediye ve il özel idaresi beyannamesi", "amount": "588.80" },
+          { "id": "sgk_notification", "label": "SGK prim bildirgesi", "amount": "588.80" }
+        ]
+      },
+      "deedFee": { "buyerPercent": 2, "sellerPercent": 2 },
+      "sources": [
+        "Gelir Vergisi Genel Tebliği (Seri No: 332), Resmî Gazete 31.12.2025 (5. mükerrer): 2026 tarifesi, ücret dışı gelirler",
+        "Damga Vergisi Kanunu Genel Tebliği (Seri No: 71), Resmî Gazete 31.12.2025, sayı 33124 (5. mükerrer): (1) sayılı tablo oranları ve maktu tutarlar; KPMG Vergi Bülteni 02.01.2026 üzerinden okundu",
+        "Damga vergisi üst sınırı (DVK md. 14): 29.115.961,10 TL, 1 Ocak 2026'dan itibaren",
+        "Harçlar Kanunu: tapu harcı alıcıdan ve satıcıdan ayrı ayrı binde 20 (toplam %4); 2026'da değişiklik yok",
+        "KDV oranları %1, %10, %20: Temmuz 2023'ten beri değişmedi (2026'da oran değişikliği bulunamadı)"
+      ]
+    }
+  },
+  "motorVehicleTax": {
+    "2026": {
+      "updatedAt": "2026-12-21",
+      "revaluationPercent": 18.95,
+      "types": [
+        {
+          "id": "car2018",
+          "label": "Otomobil (1 Ocak 2018 ve sonrası tescilli)",
+          "sizeUnit": "cm³",
+          "ageBands": [[1, 3], [4, 6], [7, 11], [12, 15], [16, null]],
+          "classes": [
+            { "upTo": 1300, "bands": [
+              { "upTo": 309100, "amounts": [5750, 4010, 2238, 1689, 593] },
+              { "upTo": 541500, "amounts": [6319, 4409, 2459, 1861, 655] },
+              { "upTo": null, "amounts": [6902, 4807, 2693, 2032, 706] }
+            ] },
+            { "upTo": 1600, "bands": [
+              { "upTo": 309100, "amounts": [10016, 7510, 4354, 3077, 1181] },
+              { "upTo": 541500, "amounts": [11023, 8264, 4794, 3375, 1290] },
+              { "upTo": null, "amounts": [12028, 9012, 5220, 3685, 1408] }
+            ] },
+            { "upTo": 1800, "bands": [
+              { "upTo": 775100, "amounts": [19472, 15226, 8948, 5458, 2113] },
+              { "upTo": null, "amounts": [21251, 16600, 9775, 5964, 2307] }
+            ] },
+            { "upTo": 2000, "bands": [
+              { "upTo": 775100, "amounts": [30679, 23625, 13886, 8264, 3248] },
+              { "upTo": null, "amounts": [33474, 25784, 15147, 9012, 3547] }
+            ] },
+            { "upTo": 2500, "bands": [
+              { "upTo": 968100, "amounts": [46027, 33413, 20874, 12465, 4930] },
+              { "upTo": null, "amounts": [50217, 36448, 22768, 13606, 5378] }
+            ] },
+            { "upTo": 3000, "bands": [
+              { "upTo": 1937500, "amounts": [64175, 55837, 34878, 18758, 6875] },
+              { "upTo": null, "amounts": [70018, 60905, 38053, 20466, 7503] }
+            ] },
+            { "upTo": 3500, "bands": [
+              { "upTo": 1937500, "amounts": [97744, 87954, 52976, 26443, 9684] },
+              { "upTo": null, "amounts": [106641, 95940, 57791, 28839, 10578] }
+            ] },
+            { "upTo": 4000, "bands": [
+              { "upTo": 3101800, "amounts": [153684, 132712, 78152, 34878, 13886] },
+              { "upTo": null, "amounts": [167671, 144770, 85271, 38053, 15147] }
+            ] },
+            { "upTo": null, "bands": [
+              { "upTo": 3683200, "amounts": [251554, 188627, 111714, 50206, 19472] },
+              { "upTo": null, "amounts": [274415, 205781, 121873, 54769, 21251] }
+            ] }
+          ]
+        },
+        {
+          "id": "car2017",
+          "label": "Otomobil (31 Aralık 2017 ve öncesi tescilli)",
+          "sizeUnit": "cm³",
+          "ageBands": [[1, 3], [4, 6], [7, 11], [12, 15], [16, null]],
+          "classes": [
+            { "upTo": 1300, "bands": [{ "upTo": null, "amounts": [5750, 4010, 2238, 1689, 593] }] },
+            { "upTo": 1600, "bands": [{ "upTo": null, "amounts": [10016, 7510, 4354, 3077, 1181] }] },
+            { "upTo": 1800, "bands": [{ "upTo": null, "amounts": [17705, 13829, 8145, 4957, 1917] }] },
+            { "upTo": 2000, "bands": [{ "upTo": null, "amounts": [27898, 21478, 12624, 7510, 2958] }] },
+            { "upTo": 2500, "bands": [{ "upTo": null, "amounts": [41840, 30372, 18977, 11333, 4479] }] },
+            { "upTo": 3000, "bands": [{ "upTo": null, "amounts": [58347, 50754, 31704, 17044, 6255] }] },
+            { "upTo": 3500, "bands": [{ "upTo": null, "amounts": [88859, 79955, 48158, 24031, 8813] }] },
+            { "upTo": 4000, "bands": [{ "upTo": null, "amounts": [139721, 120647, 71048, 31704, 12624] }] },
+            { "upTo": null, "bands": [{ "upTo": null, "amounts": [228681, 171485, 101555, 45632, 17705] }] }
+          ]
+        },
+        {
+          "id": "motorcycle",
+          "label": "Motosiklet",
+          "sizeUnit": "cm³",
+          "ageBands": [[1, 3], [4, 6], [7, 11], [12, 15], [16, null]],
+          "classes": [
+            { "upTo": 250, "bands": [{ "upTo": null, "amounts": [1069, 799, 589, 362, 136] }] },
+            { "upTo": 650, "bands": [{ "upTo": null, "amounts": [2214, 1676, 1069, 589, 362] }] },
+            { "upTo": 1200, "bands": [{ "upTo": null, "amounts": [5719, 3398, 1676, 1069, 589] }] },
+            { "upTo": null, "bands": [{ "upTo": null, "amounts": [13876, 9167, 5719, 4540, 2214] }] }
+          ]
+        },
+        {
+          "id": "minibus",
+          "label": "Minibüs",
+          "sizeUnit": null,
+          "ageBands": [[1, 6], [7, 15], [16, null]],
+          "classes": [
+            { "upTo": null, "bands": [{ "upTo": null, "amounts": [6875, 4540, 2214] }] }
+          ]
+        },
+        {
+          "id": "panelvan",
+          "label": "Panel van ve motorlu karavan",
+          "sizeUnit": "cm³",
+          "ageBands": [[1, 6], [7, 15], [16, null]],
+          "classes": [
+            { "upTo": 1900, "bands": [{ "upTo": null, "amounts": [9167, 5719, 3398] }] },
+            { "upTo": null, "bands": [{ "upTo": null, "amounts": [13876, 9167, 5719] }] }
+          ]
+        },
+        {
+          "id": "bus",
+          "label": "Otobüs",
+          "sizeUnit": "koltuk",
+          "ageBands": [[1, 6], [7, 15], [16, null]],
+          "classes": [
+            { "upTo": 25, "bands": [{ "upTo": null, "amounts": [17370, 10372, 4540] }] },
+            { "upTo": 35, "bands": [{ "upTo": null, "amounts": [20831, 17370, 6875] }] },
+            { "upTo": 45, "bands": [{ "upTo": null, "amounts": [23182, 19662, 9167] }] },
+            { "upTo": null, "bands": [{ "upTo": null, "amounts": [27811, 23182, 13876] }] }
+          ]
+        },
+        {
+          "id": "truck",
+          "label": "Kamyonet, kamyon ve çekici",
+          "sizeUnit": "kg",
+          "ageBands": [[1, 6], [7, 15], [16, null]],
+          "classes": [
+            { "upTo": 1500, "bands": [{ "upTo": null, "amounts": [6163, 4094, 2004] }] },
+            { "upTo": 3500, "bands": [{ "upTo": null, "amounts": [12488, 7234, 4094] }] },
+            { "upTo": 5000, "bands": [{ "upTo": null, "amounts": [18763, 15616, 6163] }] },
+            { "upTo": 10000, "bands": [{ "upTo": null, "amounts": [20831, 17690, 8292] }] },
+            { "upTo": 20000, "bands": [{ "upTo": null, "amounts": [25036, 20831, 12488] }] },
+            { "upTo": null, "bands": [{ "upTo": null, "amounts": [31315, 25036, 14548] }] }
+          ]
+        }
+      ],
+      "sources": [
+        "Motorlu Taşıtlar Vergisi Genel Tebliği (Seri No: 58), Resmî Gazete 31.12.2025, sayı 33124 (5. mükerrer): (I), (I/A) ve (II) sayılı tarifeler, 1 Ocak 2026'dan itibaren",
+        "Cumhurbaşkanı Kararı 30.12.2025, sayı 10783: tarifelere uygulanan yeniden değerleme oranı %18,95"
+      ]
+    }
+  },
+  "housing": {
+    "updatedAt": "2026-12-21",
+    "rentIncreaseCapPercents": {
+      "2026-01": 34.88,
+      "2026-02": 33.98,
+      "2026-03": 33.39,
+      "2026-04": 32.82,
+      "2026-05": 32.43,
+      "2026-06": 32.24,
+      "2026-07": 32.03,
+      "2026-08": 31.90,
+      "2026-09": 31.79,
+      "2026-10": 31.49,
+      "2026-11": 31.23,
+      "2026-12": 31.13
+    },
+    "electricity": {
+      "updatedAt": "2026-04-04",
+      "residentialPricePerKwh": "3.238",
+      "annualLimitKwh": { "2026": 4000, "2027": 3000 }
+    },
+    "naturalGas": {
+      "updatedAt": "2026-10-01",
+      "tier1PricePerM3": "17.88",
+      "tier2PricePerM3": "26.73"
+    },
+    "sources": [
+      "TÜİK aylık TÜFE bültenleri: 12 aylık ortalamalara göre değişim (yenileme ayı = bir önceki ayın verisi); Aralık 2026 değeri Kasım 2026 verisidir",
+      "Elektrik: EPDK tarifesi 4 Nisan 2026 (mesken %25 zam); 100 kWh için fatura 323,8 TL (Milliyet, 04.04.2026) → ortalama 3,238 TL/kWh, vergiler dahil. Yıllık destek sınırı 4.000 kWh (2026), 3.000 kWh (2027)",
+      "Doğal gaz: BOTAŞ konut tarifesi 4 Nisan 2026 (Kademe-1 10,62 / Kademe-2 18 TL/Sm3, vergi ve dağıtım öncesi); vergiler ve sistem kullanım bedeli dahil ortalama 17,88 / 26,73 TL/m3 (Yeni Asır, 01.10.2026). Dağıtım şirketine göre değişir"
+    ]
+  },
+  "labor": {
+    "updatedAt": "2026-12-21",
+    "severanceCeilings": [
+      { "from": "2020-01-01", "to": "2020-06-30", "amount": "6730.15" },
+      { "from": "2020-07-01", "to": "2020-12-31", "amount": "7117.17" },
+      { "from": "2021-01-01", "to": "2021-06-30", "amount": "7638.96" },
+      { "from": "2021-07-01", "to": "2021-12-31", "amount": "8284.51" },
+      { "from": "2022-01-01", "to": "2022-06-30", "amount": "10848.59" },
+      { "from": "2022-07-01", "to": "2022-12-31", "amount": "15371.40" },
+      { "from": "2023-01-01", "to": "2023-06-30", "amount": "19982.83" },
+      { "from": "2023-07-01", "to": "2023-12-31", "amount": "23489.83" },
+      { "from": "2024-01-01", "to": "2024-06-30", "amount": "35058.58" },
+      { "from": "2024-07-01", "to": "2024-12-31", "amount": "41828.42" },
+      { "from": "2025-01-01", "to": "2025-06-30", "amount": "46655.43" },
+      { "from": "2025-07-01", "to": "2025-12-31", "amount": "53919.68" },
+      { "from": "2026-01-01", "to": "2026-06-30", "amount": "64948.77" },
+      { "from": "2026-07-01", "to": "2026-12-31", "amount": "73729.87" }
+    ],
+    "unemployment": {
+      "incomePercent": 40,
+      "capPercentOfMinimumWage": 80,
+      "tiers": [
+        { "minPremiumDays": 600, "benefitDays": 180 },
+        { "minPremiumDays": 900, "benefitDays": 240 },
+        { "minPremiumDays": 1080, "benefitDays": 300 }
+      ]
+    },
+    "holidays": [
+      { "date": "2024-01-01", "name": "Yılbaşı" },
+      { "date": "2024-04-10", "name": "Ramazan Bayramı 1. gün" },
+      { "date": "2024-04-11", "name": "Ramazan Bayramı 2. gün" },
+      { "date": "2024-04-12", "name": "Ramazan Bayramı 3. gün" },
+      { "date": "2024-04-23", "name": "Ulusal Egemenlik ve Çocuk Bayramı" },
+      { "date": "2024-05-01", "name": "Emek ve Dayanışma Günü" },
+      { "date": "2024-05-19", "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı" },
+      { "date": "2024-06-16", "name": "Kurban Bayramı 1. gün" },
+      { "date": "2024-06-17", "name": "Kurban Bayramı 2. gün" },
+      { "date": "2024-06-18", "name": "Kurban Bayramı 3. gün" },
+      { "date": "2024-06-19", "name": "Kurban Bayramı 4. gün" },
+      { "date": "2024-07-15", "name": "Demokrasi ve Milli Birlik Günü" },
+      { "date": "2024-08-30", "name": "Zafer Bayramı" },
+      { "date": "2024-10-29", "name": "Cumhuriyet Bayramı" },
+      { "date": "2025-01-01", "name": "Yılbaşı" },
+      { "date": "2025-03-30", "name": "Ramazan Bayramı 1. gün" },
+      { "date": "2025-03-31", "name": "Ramazan Bayramı 2. gün" },
+      { "date": "2025-04-01", "name": "Ramazan Bayramı 3. gün" },
+      { "date": "2025-04-23", "name": "Ulusal Egemenlik ve Çocuk Bayramı" },
+      { "date": "2025-05-01", "name": "Emek ve Dayanışma Günü" },
+      { "date": "2025-05-19", "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı" },
+      { "date": "2025-06-06", "name": "Kurban Bayramı 1. gün" },
+      { "date": "2025-06-07", "name": "Kurban Bayramı 2. gün" },
+      { "date": "2025-06-08", "name": "Kurban Bayramı 3. gün" },
+      { "date": "2025-06-09", "name": "Kurban Bayramı 4. gün" },
+      { "date": "2025-07-15", "name": "Demokrasi ve Milli Birlik Günü" },
+      { "date": "2025-08-30", "name": "Zafer Bayramı" },
+      { "date": "2025-10-29", "name": "Cumhuriyet Bayramı" },
+      { "date": "2026-01-01", "name": "Yılbaşı" },
+      { "date": "2026-03-20", "name": "Ramazan Bayramı 1. gün" },
+      { "date": "2026-03-21", "name": "Ramazan Bayramı 2. gün" },
+      { "date": "2026-03-22", "name": "Ramazan Bayramı 3. gün" },
+      { "date": "2026-04-23", "name": "Ulusal Egemenlik ve Çocuk Bayramı" },
+      { "date": "2026-05-01", "name": "Emek ve Dayanışma Günü" },
+      { "date": "2026-05-19", "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı" },
+      { "date": "2026-05-27", "name": "Kurban Bayramı 1. gün" },
+      { "date": "2026-05-28", "name": "Kurban Bayramı 2. gün" },
+      { "date": "2026-05-29", "name": "Kurban Bayramı 3. gün" },
+      { "date": "2026-05-30", "name": "Kurban Bayramı 4. gün" },
+      { "date": "2026-07-15", "name": "Demokrasi ve Milli Birlik Günü" },
+      { "date": "2026-08-30", "name": "Zafer Bayramı" },
+      { "date": "2026-10-29", "name": "Cumhuriyet Bayramı" },
+      { "date": "2027-01-01", "name": "Yılbaşı" },
+      { "date": "2027-03-09", "name": "Ramazan Bayramı 1. gün" },
+      { "date": "2027-03-10", "name": "Ramazan Bayramı 2. gün" },
+      { "date": "2027-03-11", "name": "Ramazan Bayramı 3. gün" },
+      { "date": "2027-04-23", "name": "Ulusal Egemenlik ve Çocuk Bayramı" },
+      { "date": "2027-05-01", "name": "Emek ve Dayanışma Günü" },
+      { "date": "2027-05-16", "name": "Kurban Bayramı 1. gün" },
+      { "date": "2027-05-17", "name": "Kurban Bayramı 2. gün" },
+      { "date": "2027-05-18", "name": "Kurban Bayramı 3. gün" },
+      { "date": "2027-05-19", "name": "Kurban Bayramı 4. gün ve Atatürk'ü Anma, Gençlik ve Spor Bayramı" },
+      { "date": "2027-07-15", "name": "Demokrasi ve Milli Birlik Günü" },
+      { "date": "2027-08-30", "name": "Zafer Bayramı" },
+      { "date": "2027-10-29", "name": "Cumhuriyet Bayramı" }
+    ],
+    "maternity": {
+      "weeksBefore": 8,
+      "multipleExtraWeeksBefore": 2,
+      "weeksAfter": 16,
+      "workUntilWeeksBefore": 2
+    },
+    "retirement": {
+      "eyt": {
+        "lastStartDate": "1999-09-08",
+        "femaleInsuranceYears": 20,
+        "maleInsuranceYears": 25,
+        "premiumDays": {
+          "4a": {
+            "female": [
+              { "fromStart": "1981-09-09", "days": 5000 },
+              { "fromStart": "1985-05-24", "days": 5075 },
+              { "fromStart": "1986-05-24", "days": 5150 },
+              { "fromStart": "1987-05-24", "days": 5225 },
+              { "fromStart": "1988-05-24", "days": 5300 },
+              { "fromStart": "1989-05-24", "days": 5375 },
+              { "fromStart": "1990-05-24", "days": 5450 },
+              { "fromStart": "1991-05-24", "days": 5525 },
+              { "fromStart": "1992-05-24", "days": 5600 },
+              { "fromStart": "1993-05-24", "days": 5675 },
+              { "fromStart": "1994-05-24", "days": 5750 },
+              { "fromStart": "1995-05-24", "days": 5825 },
+              { "fromStart": "1996-05-24", "days": 5900 },
+              { "fromStart": "1997-05-24", "days": 5975 }
+            ],
+            "male": [
+              { "fromStart": "1976-09-09", "days": 5000 },
+              { "fromStart": "1980-11-24", "days": 5075 },
+              { "fromStart": "1982-05-24", "days": 5150 },
+              { "fromStart": "1983-11-24", "days": 5225 },
+              { "fromStart": "1985-05-24", "days": 5300 },
+              { "fromStart": "1986-11-24", "days": 5375 },
+              { "fromStart": "1988-05-24", "days": 5450 },
+              { "fromStart": "1989-11-24", "days": 5525 },
+              { "fromStart": "1991-05-24", "days": 5600 },
+              { "fromStart": "1992-11-24", "days": 5675 },
+              { "fromStart": "1994-05-24", "days": 5750 },
+              { "fromStart": "1995-11-24", "days": 5825 },
+              { "fromStart": "1997-05-24", "days": 5900 },
+              { "fromStart": "1998-11-24", "days": 5975 }
+            ]
+          },
+          "4b": { "female": 7200, "male": 9000 }
+        }
+      },
+      "middle": {
+        "lastStartDate": "2008-04-30",
+        "femaleAge": 58,
+        "maleAge": 60,
+        "premiumDays": { "4a": 7000, "4b": 9000 },
+        "alternative4a": { "insuranceYears": 25, "premiumDays": 4500 }
+      },
+      "late": {
+        "femaleAge": 58,
+        "maleAge": 60,
+        "premiumDays": { "4a": 7200, "4b": 9000 },
+        "ageSteps": [
+          { "fromYear": 2036, "femaleAge": 59, "maleAge": 61 },
+          { "fromYear": 2038, "femaleAge": 60, "maleAge": 62 },
+          { "fromYear": 2040, "femaleAge": 61, "maleAge": 63 },
+          { "fromYear": 2042, "femaleAge": 62, "maleAge": 64 },
+          { "fromYear": 2044, "femaleAge": 63, "maleAge": 65 },
+          { "fromYear": 2046, "femaleAge": 64, "maleAge": 65 },
+          { "fromYear": 2048, "femaleAge": 65, "maleAge": 65 }
+        ]
+      }
+    },
+    "sources": [
+      "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi (Sıra No: 5), 02.07.2026: 1 Temmuz 2026 kıdem tazminatı tavanı 73.729,87 TL; önceki dönemler alomaliye.com tavan tablosundan",
+      "4447 sayılı Kanun md. 50-51: işsizlik ödeneği günlük kazancın %40'ı, brüt asgari ücretin %80'ini aşamaz; 600/900/1080 gün prim için 180/240/300 gün",
+      "Resmî tatil günleri: 2429 sayılı Kanun ve Diyanet takvimi; 2027 tarihleri Aralık 2026'da açıklandı",
+      "5510 sayılı Kanun md. 28 ve geçici md. 9, 506 sayılı Kanun geçici md. 81 ve 7438 sayılı Kanun (EYT): sigortalılık başlangıcına göre yaş, süre ve prim günü şartları; 2008 sonrası sigortalılarda yaş, prim gününün dolduğu tarihe göre belirlenir. SGK'nın kendi sorgulaması esastır",
+      "4857 sayılı İş Kanunu md. 74 (22.04.2026 tarihli 7578 sayılı Kanun, RG 01.05.2026): analık izni doğumdan önce 8, sonra 16 hafta; çoğul gebelikte önceye 2 hafta eklenir; hekim onayıyla doğuma 2 hafta kalana kadar çalışılabilir"
+    ]
+  },
+  "exams": {
+    "updatedAt": "2026-12-21",
+    "lgs": {
+      "basis": "2024",
+      "baseScore": 196.62,
+      "perNet": {
+        "turkce": 4.107,
+        "matematik": 4.632,
+        "fen": 3.889,
+        "inkilap": 1.729,
+        "din": 1.818,
+        "ingilizce": 1.531
+      }
+    },
+    "yks": {
+      "tytPercent": 40,
+      "aytPercent": 60,
+      "obpPercent": 12,
+      "obpPreviousPercent": 6
+    },
+    "sources": [
+      "LGS: MEB net → puan tablosu yayımlamaz; katsayılar 2024 sınav sonuçlarından geri hesaplanmış tahminlerdir (hemenhesap.com, 03.12.2026)",
+      "YKS: ÖSYM kılavuzundaki TYT %40 / AYT %60 ağırlığı ve OBP katkısı (OBP × 0,12; önceki yıl yerleşenlerde 0,06); puan, netlerin doğrusal tahminidir"
+    ]
+  },
+  "inflation": {
+    "updatedAt": "2026-12-22",
+    "annualCpiPercents": {
+      "2026-09": 29.73,
+      "2026-10": 29.77,
+      "2026-11": 30.08
+    },
+    "sources": [
+      "TCMB Tüketici Fiyatları tablosu: TÜİK TÜFE yıllık % değişim"
+    ]
+  }
+}
